@@ -45,5 +45,5 @@ if [ "${GDB:-0}" = "1" ]; then
     echo ">>> GDB on: frozen, waiting for gdb on :1234"
 fi
 
-echo ">>> booting (Ctrl-A X to quit QEMU)"
+echo ">>> booting (Ctrl-C to quit QEMU)"
 exec qemu-system-x86_64 "${QEMU_FLAGS[@]}"
